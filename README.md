@@ -14,11 +14,13 @@ Even Stitch keeps the pattern names, sizes, iron spacings and settings you enter
 
 ### Sharing and services
 
-Nothing leaves the app unless you share the numbers as text, print or share a PDF, or save a backup file. You choose where it goes, and that service’s own terms apply. There is no sync. Apple handles the purchase and its restore; the developer never sees your payment details. The app may ask Apple to show its usual rating prompt.
+Nothing leaves the app unless you share the numbers as text, print or share a PDF, or save a backup file. You choose where it goes, and that service’s own terms apply. There is no sync. Apple handles the purchase and its restore; the developer never sees your payment details. The app may ask Apple to show its usual rating prompt; for that it counts, on your device only, how often and on how many days you finish something.
+
+So that your purchase still counts when Apple’s service does not answer, the app keeps a note of the last purchase Apple confirmed in this device’s keychain: its number and date, and whether it came through your family. The note stays on this device, even after you remove the app, and is deleted when Apple reports a refund.
 
 ### Keeping and deleting data
 
-Your patterns stay until you delete them. Delete all data, in About &amp; Privacy, removes the patterns and irons from the app. Deleting the app removes its data from the device. Your device’s own backup, such as iCloud Backup, may include the app’s data. Files you shared or saved elsewhere stay where you put them until you delete them there.
+Your patterns stay until you delete them. Delete all saved data, in About &amp; Privacy, removes the patterns and irons from the app. Settings such as units and leather color stay until you delete the app. Deleting the app removes its data from the device, except the purchase note described above. Your device’s own backup, such as iCloud Backup, may include the app’s data. Files you shared or saved elsewhere stay where you put them until you delete them there.
 
 ### This website and support
 
